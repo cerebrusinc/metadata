@@ -2,7 +2,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "$id": "https://raw.githubusercontent.com/cerebrusinc/metadata/main/schema.json",
   "title": "Cabibi Server Metadata",
-  "description": "Strict metadata schema for Cabibi Server",
+  "description": "Strict metadata schema for Cerebrus Group projects",
   "type": "object",
   "required": ["version", "name", "publisher", "authors", "description", "license"],
   "additionalProperties": false,
